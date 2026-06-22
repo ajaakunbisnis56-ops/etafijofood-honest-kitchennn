@@ -1,0 +1,6 @@
+{
+  "name": "Etafijofood Honest Kitchen",
+  "description": "Website E-Commerce Makanan Rumahan Premium",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

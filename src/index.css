@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-brand-cream: #1C1917; /* stone-900: warm very dark gray for main bg */
+  --color-brand-olive: #92A34F; /* slightly muted but visible olive */
+  --color-brand-olive-light: #A3B85B;
+  --color-brand-terracotta: #D3A17E; /* muted terracotta */
+  --color-brand-dark: #FAFAF9; /* stone-50: almost white for main headings */
+  --color-brand-gray: #A8A29E; /* stone-400: warm gray for secondary text */
+  --color-brand-input: #292524; /* stone-800: for inputs and cards */
+  --color-brand-whatsapp: #25D366;
+
+  /* Overriding standard Tailwind colors for elegant global Dark Mode */
+  --color-white: #292524;      /* "white" maps to card background (stone-800) */
+  --color-gray-50: #1C1917;    /* Appears deeper than cards */
+  --color-gray-100: #292524;   
+  --color-gray-200: #44403C;   /* borders (stone-700) */
+  --color-gray-300: #57534E;   /* muted elements (stone-600) */
+  --color-gray-400: #78716C;   /* muted text (stone-500) */
+  --color-gray-500: #A8A29E;   /* secondary text (stone-400) */
+  --color-gray-600: #D6D3D1;   
+  --color-gray-700: #E7E5E4;
+  --color-gray-800: #F5F5F4;
+  --color-gray-900: #FAFAF9;   /* "gray-900" maps to almost white */
+  --color-black: #000000;
+}
+
+body {
+  @apply font-sans bg-brand-cream text-brand-gray antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-serif text-brand-dark;
+}
